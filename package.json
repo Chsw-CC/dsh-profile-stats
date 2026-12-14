@@ -66,9 +66,10 @@
     "compatibility": {
       "dshReleases": {
         "0.2.1-rc.5": "verified",
-        "0.3.0-rc.1": "verified"
+        "0.3.0-rc.1": "verified",
+        "0.3.0-rc.2": "verified"
       },
-      "note": "Host half uses ctx.sessionQuery (listSessions / readSession incl. inheritedEventCount) and ctx.webServer.register; client half uses slots.inject/register plus the locale service. On a host without those APIs the plugin fails to load instead of showing wrong numbers. 0.3.0-rc.1 was verified by folding the same session logs on both hosts: the snapshots were identical."
+      "note": "Host half uses ctx.sessionQuery (listSessions / readSession incl. inheritedEventCount) and ctx.webServer.register; client half uses slots.inject/register plus the locale service. On a host without those APIs the plugin fails to load instead of showing wrong numbers. 0.3.0-rc.1 and 0.3.0-rc.2 were verified by folding the same session logs on both hosts: the snapshots were identical."
     }
   }
 }

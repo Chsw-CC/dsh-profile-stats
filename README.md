@@ -244,7 +244,7 @@ The plugin writes only these files, all outside the package:
 
 | Requirement | Value |
 |---|---|
-| dsh | `>= 0.2.1-rc.5 < 0.3.0` · `>= 0.3.0-rc.1 < 0.4.0` (verified on `0.2.1-rc.5`, `0.3.0-rc.1`) |
+| dsh | `>= 0.2.1-rc.5 < 0.3.0` · `>= 0.3.0-rc.1 < 0.4.0` (verified on `0.2.1-rc.5`, `0.3.0-rc.1`, `0.3.0-rc.2`) |
 | Other plugins | none |
 | Runtime dependencies | none |
 
