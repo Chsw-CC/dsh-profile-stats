@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.4.23 — 2026-12-15
+
+- feat: support DSH 0.3 (0.3.0-rc.1 / rc.2)
+
+
 ## 2.4.22 — 2026-12-08
 
 - fix: stop repeating the same per-session read failure every scan
